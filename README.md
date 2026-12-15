@@ -128,6 +128,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0120-triangle](https://github.com/udaykumarv01/Leetcode-DSA/tree/master/0120-triangle) |
 | [0566-reshape-the-matrix](https://github.com/udaykumarv01/Leetcode-DSA/tree/master/0566-reshape-the-matrix) |
 | [1207-unique-number-of-occurrences](https://github.com/udaykumarv01/Leetcode-DSA/tree/master/1207-unique-number-of-occurrences) |
+| [1992-find-all-groups-of-farmland](https://github.com/udaykumarv01/Leetcode-DSA/tree/master/1992-find-all-groups-of-farmland) |
 | [2352-equal-row-and-column-pairs](https://github.com/udaykumarv01/Leetcode-DSA/tree/master/2352-equal-row-and-column-pairs) |
 | [3665-twisted-mirror-path-count](https://github.com/udaykumarv01/Leetcode-DSA/tree/master/3665-twisted-mirror-path-count) |
 ## Hash Table
@@ -146,10 +147,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0566-reshape-the-matrix](https://github.com/udaykumarv01/Leetcode-DSA/tree/master/0566-reshape-the-matrix) |
+| [1992-find-all-groups-of-farmland](https://github.com/udaykumarv01/Leetcode-DSA/tree/master/1992-find-all-groups-of-farmland) |
 | [2352-equal-row-and-column-pairs](https://github.com/udaykumarv01/Leetcode-DSA/tree/master/2352-equal-row-and-column-pairs) |
 | [3665-twisted-mirror-path-count](https://github.com/udaykumarv01/Leetcode-DSA/tree/master/3665-twisted-mirror-path-count) |
 ## Breadth-First Search
 |  |
 | ------- |
 | [0301-remove-invalid-parentheses](https://github.com/udaykumarv01/Leetcode-DSA/tree/master/0301-remove-invalid-parentheses) |
+| [1992-find-all-groups-of-farmland](https://github.com/udaykumarv01/Leetcode-DSA/tree/master/1992-find-all-groups-of-farmland) |
+## Depth-First Search
+|  |
+| ------- |
+| [1992-find-all-groups-of-farmland](https://github.com/udaykumarv01/Leetcode-DSA/tree/master/1992-find-all-groups-of-farmland) |
 <!---LeetCode Topics End-->
